@@ -10,7 +10,7 @@ substitute them.
 ## Install
 
 ```sh
-npm install @bounded-systems/host @bounded-systems/env
+npx jsr add @bounded-systems/host @bounded-systems/env
 ```
 
 ## Usage
